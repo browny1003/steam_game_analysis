@@ -1,0 +1,262 @@
+category,app_id,name,price_raw,discount_rate
+AAA_OpenWorld,294100,RimWorld,"₩ 30,000",20
+AAA_OpenWorld,1091500,Cyberpunk 2077,"₩ 29,700",55
+AAA_OpenWorld,1623730,Palworld,"₩ 24,000",25
+AAA_OpenWorld,2246340,Monster Hunter Wilds,"₩ 46,640",45
+AAA_OpenWorld,553850,HELLDIVERS™ 2,"₩ 44,800",0
+AAA_OpenWorld,3321460,Crimson Desert,"₩ 79,800",0
+AAA_OpenWorld,3681010,Nioh 3,"₩ 79,800",0
+AAA_OpenWorld,3240220,Grand Theft Auto V Enhanced,"₩ 36,790",0
+AAA_OpenWorld,1808500,ARC Raiders,"₩ 58,900",0
+AAA_OpenWorld,1245620,ELDEN RING,"₩ 64,800",0
+AAA_OpenWorld,108600,Project Zomboid,"₩ 21,500",0
+AAA_OpenWorld,2322010,God of War Ragnarök,"₩ 42,080",33
+AAA_OpenWorld,374320,DARK SOULS™ III,"₩ 24,900",50
+AAA_OpenWorld,2215430,Ghost of Tsushima DIRECTOR'S CUT,"₩ 37,680",40
+AAA_OpenWorld,2483190,Forza Horizon 6,"₩ 79,800",0
+AAA_OpenWorld,1817070,Marvel’s Spider-Man Remastered,"₩ 25,120",60
+AAA_OpenWorld,413150,Stardew Valley,"₩ 16,000",0
+AAA_OpenWorld,252490,Rust,"₩ 21,000",50
+AAA_OpenWorld,2651280,Marvel's Spider-Man 2,"₩ 50,240",20
+AAA_OpenWorld,322330,Don't Starve Together,"₩ 5,270",66
+AAA_OpenWorld,1621690,Core Keeper,"₩ 21,500",0
+AAA_OpenWorld,582010,Monster Hunter: World,"₩ 12,140",67
+AAA_OpenWorld,3008130,Dying Light: The Beast,"₩ 49,350",25
+AAA_OpenWorld,1766060,HumanitZ,"₩ 12,900",40
+AAA_OpenWorld,648800,Raft,"₩ 21,000",0
+AAA_OpenWorld,1593500,God of War,"₩ 21,120",60
+AAA_OpenWorld,394360,Hearts of Iron IV,"₩ 55,000",0
+AAA_OpenWorld,1446780,MONSTER HUNTER RISE,"₩ 9,960",80
+AAA_OpenWorld,275850,No Man's Sky,"₩ 25,200",60
+AAA_OpenWorld,3937550,Yakuza Kiwami 3 & Dark Ties,"₩ 69,800",0
+AAA_OpenWorld,227300,Euro Truck Simulator 2,"₩ 13,640",0
+AAA_OpenWorld,949230,Cities: Skylines II,"₩ 38,500",30
+AAA_OpenWorld,105600,Terraria,"₩ 11,000",0
+AAA_OpenWorld,1594940,Little Witch in the Woods,"₩ 16,120",25
+AAA_OpenWorld,261550,Mount & Blade II: Bannerlord,"₩ 60,000",0
+AAA_OpenWorld,2622380,ELDEN RING NIGHTREIGN,"₩ 49,800",0
+AAA_OpenWorld,3280350,DEATH STRANDING 2: ON THE BEACH,"₩ 79,800",0
+AAA_OpenWorld,346110,ARK: Survival Evolved,"₩ 10,890",34
+AAA_OpenWorld,1850570,DEATH STRANDING DIRECTOR'S CUT,"₩ 11,250",75
+AAA_OpenWorld,1364780,Street Fighter™ 6,"₩ 22,400",50
+AAA_OpenWorld,1817190,Marvel’s Spider-Man: Miles Morales,"₩ 21,120",60
+AAA_OpenWorld,1174180,Red Dead Redemption 2,"₩ 73,000",0
+AAA_OpenWorld,2787320,Revenge of the Savage Planet,"₩ 15,750",50
+AAA_OpenWorld,457140,Oxygen Not Included,"₩ 7,800",70
+AAA_OpenWorld,489830,The Elder Scrolls V: Skyrim Special Edition,"₩ 11,250",75
+AAA_OpenWorld,1203620,Enshrouded,"₩ 31,000",0
+AAA_OpenWorld,2988580,Yakuza 0 Director's Cut,"₩ 38,360",30
+AAA_OpenWorld,2420110,Horizon Forbidden West™ Complete Edition,"₩ 37,680",40
+AAA_OpenWorld,2537590,Microsoft Flight Simulator 2024,"₩ 80,000",0
+AAA_OpenWorld,292030,The Witcher 3: Wild Hunt,"₩ 6,960",80
+AAA_OpenWorld,892970,Valheim,"₩ 22,000",0
+AAA_OpenWorld,1371980,No Rest for the Wicked,"₩ 42,000",0
+AAA_OpenWorld,526870,Satisfactory,"₩ 42,000",0
+AAA_OpenWorld,427520,Factorio,"₩ 40,000",0
+AAA_OpenWorld,805550,Assetto Corsa Competizione,"₩ 12,000",75
+AAA_OpenWorld,1285190,Borderlands 4,"₩ 59,360",30
+AAA_OpenWorld,2408820,Luma Island,"₩ 14,350",30
+AAA_OpenWorld,2661300,Grounded 2,"₩ 34,800",0
+AAA_OpenWorld,2277560,WUCHANG: Fallen Feathers,"₩ 41,860",30
+AAA_OpenWorld,1771300,Kingdom Come: Deliverance II,"₩ 60,800",0
+AAA_OpenWorld,476600,Call of Duty®: WWII,"₩ 27,690",67
+AAA_OpenWorld,239140,Dying Light,"₩ 3,290",88
+AAA_OpenWorld,1196590,Resident Evil Village,"₩ 12,450",75
+AAA_OpenWorld,1326470,Sons Of The Forest,"₩ 32,000",0
+AAA_OpenWorld,534380,Dying Light 2 Stay Human: Reloaded Edition,"₩ 19,800",70
+AAA_OpenWorld,1790600,DRAGON BALL: Sparking! ZERO,"₩ 59,900",50
+AAA_OpenWorld,518790,theHunter: Call of the Wild™,"₩ 2,150",90
+AAA_OpenWorld,1089090,ONE PIECE: PIRATE WARRIORS 4,"₩ 16,760",79
+AAA_OpenWorld,1588550,Cairn,"₩ 32,000",0
+AAA_OpenWorld,364360,Total War: WARHAMMER,"₩ 14,950",75
+AAA_OpenWorld,242760,The Forest,"₩ 20,500",0
+AAA_OpenWorld,244210,Assetto Corsa,"₩ 5,120",75
+AAA_OpenWorld,2054970,Dragon's Dogma 2,"₩ 36,460",58
+AAA_OpenWorld,1084600,My Time at Sandrock,"₩ 17,920",60
+AAA_OpenWorld,2399830,ARK: Survival Ascended,"₩ 61,000",0
+AAA_OpenWorld,1551360,Forza Horizon 5,"₩ 59,900",0
+AAA_OpenWorld,594650,Hunt: Showdown 1896,"₩ 16,510",55
+AAA_OpenWorld,1030300,Hollow Knight: Silksong,"₩ 21,500",0
+AAA_OpenWorld,284160,BeamNG.drive,"₩ 21,600",20
+AAA_OpenWorld,3159330,Assassin’s Creed Shadows,"₩ 79,000",0
+AAA_OpenWorld,1172620,Sea of Thieves: 2025 Edition,"₩ 39,900",0
+AAA_OpenWorld,477160,Human Fall Flat,"₩ 18,000",0
+AAA_OpenWorld,2561580,Horizon Zero Dawn™ Remastered,"₩ 35,280",40
+AAA_OpenWorld,2958130,Jurassic World Evolution 3,"₩ 63,000",0
+AAA_OpenWorld,1812450,Bellwright,"₩ 21,120",34
+AAA_OpenWorld,1235140,Yakuza: Like a Dragon,"₩ 7,920",60
+AAA_OpenWorld,703080,Planet Zoo,"₩ 46,000",0
+AAA_OpenWorld,3285500,Three Kingdoms Mushouden,"₩ 21,600",20
+AAA_OpenWorld,1169040,Necesse,"₩ 16,500",0
+AAA_OpenWorld,3717340,Yakuza Kiwami 2,"₩ 22,400",30
+AAA_OpenWorld,367520,Hollow Knight,"₩ 16,500",0
+AAA_OpenWorld,3717330,Yakuza Kiwami,"₩ 14,980",30
+AAA_OpenWorld,629820,Maneater,"₩ 8,200",80
+AAA_OpenWorld,851850,DRAGON BALL Z: KAKAROT,"₩ 22,350",25
+AAA_OpenWorld,2406770,Bodycam,"₩ 37,500",0
+AAA_OpenWorld,397540,Borderlands 3,"₩ 6,490",90
+AAA_OpenWorld,3058630,Assetto Corsa EVO,"₩ 35,840",20
+AAA_OpenWorld,1716740,Starfield,"₩ 47,990",40
+AAA_OpenWorld,2221490,Tom Clancy’s The Division® 2,"₩ 34,000",0
+AAA_OpenWorld,1259420,Days Gone,"₩ 17,920",60
+AAA_OpenWorld,2375550,Like a Dragon Gaiden: The Man Who Erased His Name,"₩ 14,940",70
+AAA_OpenWorld,1151340,Fallout 76,"₩ 44,500",0
+AAA_OpenWorld,251570,7 Days to Die,"₩ 47,000",0
+AAA_OpenWorld,1604030,V Rising,"₩ 34,500",0
+AAA_OpenWorld,312520,Rain World,"₩ 23,900",31
+AAA_OpenWorld,3164500,Schedule I,"₩ 21,500",0
+AAA_OpenWorld,1250410,Microsoft Flight Simulator (2020) 40th Anniversary Edition,"₩ 59,900",0
+AAA_OpenWorld,3772960,UMIGARI | ウミガリ,"₩ 14,500",0
+AAA_OpenWorld,1071870,Biped,"₩ 2,320",85
+AAA_OpenWorld,1895880,Ratchet & Clank: Rift Apart,"₩ 25,120",60
+AAA_OpenWorld,962130,Grounded,"₩ 39,900",0
+AAA_OpenWorld,758870,Kynseed,"₩ 6,750",75
+AAA_OpenWorld,270880,American Truck Simulator,"₩ 13,640",0
+AAA_OpenWorld,1635450,Longvinter,"₩ 21,500",0
+AAA_OpenWorld,1527950,Wartales,"₩ 36,000",0
+AAA_OpenWorld,1466860,Age of Empires IV: Anniversary Edition,"₩ 39,900",0
+AAA_OpenWorld,1363080,Manor Lords,"₩ 39,900",0
+AAA_OpenWorld,1941540,Mafia: The Old Country,"₩ 48,640",20
+AAA_OpenWorld,2840770,Avatar: Frontiers of Pandora™,"₩ 34,000",0
+AAA_OpenWorld,2361680,Path of Kung Fu,"₩ 13,200",20
+AAA_OpenWorld,1335830,Len's Island,"₩ 27,000",0
+AAA_OpenWorld,1284190,The Planet Crafter,"₩ 16,140",40
+AAA_OpenWorld,1659040,HITMAN World of Assassination,"₩ 32,000",0
+AAA_OpenWorld,2362050,MY HERO ACADEMIA: All’s Justice,"₩ 69,800",0
+AAA_OpenWorld,1643320,S.T.A.L.K.E.R. 2: Heart of Chornobyl,"₩ 45,430",30
+AAA_OpenWorld,2119830,MISERY,"₩ 14,500",0
+AAA_OpenWorld,2933620,Call of Duty®: Black Ops 6,"₩ 39,160",60
+AAA_OpenWorld,305620,The Long Dark,"₩ 21,500",0
+AAA_OpenWorld,1805480,Like a Dragon: Ishin!,"₩ 12,960",80
+AAA_OpenWorld,3855540,BLACK SOULS II,"₩ 13,950",10
+AAA_OpenWorld,2677660,Indiana Jones and the Great Circle,"₩ 63,990",20
+AAA_OpenWorld,3112260,Virtua Fighter 5 R.E.V.O. World Stage,"₩ 12,960",40
+AAA_OpenWorld,1377380,Night of the Dead,"₩ 32,000",0
+AAA_OpenWorld,264710,Subnautica,"₩ 33,700",0
+AAA_OpenWorld,1631270,StarRupture,"₩ 26,400",0
+AAA_OpenWorld,2489330,Whiskerwood,"₩ 29,900",0
+AAA_OpenWorld,1676840,For The King II,"₩ 29,500",0
+AAA_OpenWorld,1153410,JDM: Japanese Drift Master,"₩ 22,500",40
+AAA_OpenWorld,1341200,DYNASTY WARRIORS 9 Empires,"₩ 32,400",50
+AAA_OpenWorld,3755860,BLACK SOULS,"₩ 13,950",10
+AAA_OpenWorld,2623190,The Elder Scrolls IV: Oblivion Remastered,"₩ 44,720",20
+AAA_OpenWorld,814380,Sekiro™: Shadows Die Twice - GOTY Edition,"₩ 75,000",0
+AAA_OpenWorld,1874880,Arma Reforger,"₩ 44,900",0
+AAA_OpenWorld,1211020,Wobbly Life,"₩ 25,270",0
+AAA_OpenWorld,312660,Sniper Elite 4,"₩ 6,500",90
+AAA_OpenWorld,429050,Feed and Grow: Fish,"₩ 16,000",0
+AAA_OpenWorld,1585180,Drova - Forsaken Kin,"₩ 27,000",0
+AAA_OpenWorld,1876890,Wandering Sword,"₩ 20,250",25
+AAA_OpenWorld,527230,For The King,"₩ 20,500",0
+AAA_OpenWorld,1134700,Wild Terra 2: New Lands,"₩ 39,900",0
+Indie,2444750,Shape of Dreams,"₩ 18,900",30
+Indie,1426210,It Takes Two Friend's Pass,,0
+Indie,1145350,Hades II,"₩ 25,600",20
+Indie,3167020,Escape From Duckov,"₩ 13,200",20
+Indie,728880,Overcooked! 2,"₩ 6,500",75
+Indie,1904480,Absolum,"₩ 22,350",25
+Indie,1260320,Party Animals,"₩ 15,540",40
+Indie,1943950,Escape the Backrooms,"₩ 8,400",20
+Indie,2827200,MIMESIS,"₩ 11,000",0
+Indie,1145360,Hades,"₩ 9,450",65
+Indie,2436940,Sephiria,"₩ 16,500",0
+Indie,2273430,BlazBlue Entropy Effect,"₩ 16,120",25
+Indie,2879840,Escape Simulator 2,"₩ 19,900",0
+Indie,1190970,House Flipper 2,"₩ 27,590",35
+Indie,2871390,Poly TD,"₩ 8,900",0
+Indie,632360,Risk of Rain 2,"₩ 8,580",67
+Indie,286160,Tabletop Simulator,"₩ 21,500",0
+Indie,3757210,Agreeee,"₩ 5,600",0
+Indie,1256670,Library Of Ruina,"₩ 31,000",0
+Indie,774171,Muse Dash,₩ 610,82
+Indie,880940,Pummel Party,"₩ 16,500",0
+Indie,1217060,Gunfire Reborn,"₩ 11,270",45
+Indie,2794590,Scam Line,"₩ 5,600",0
+Indie,1859910,Legend of Mortal,"₩ 18,000",10
+Indie,3949040,RV There Yet?,"₩ 8,900",0
+Indie,1435790,Escape Simulator,"₩ 19,900",0
+Indie,2592160,Dispatch,"₩ 32,000",0
+Indie,739630,Phasmophobia,"₩ 21,500",0
+Indie,3205380,Omelet You Cook,"₩ 10,890",34
+Indie,3300800,HER TREES : PUZZLE DREAM,"₩ 4,500",0
+Indie,568220,Lobotomy Corporation | Monster Management Simulation,"₩ 26,000",0
+Indie,977950,A Dance of Fire and Ice,"₩ 6,500",0
+Indie,1868140,DAVE THE DIVER,"₩ 24,000",0
+Indie,250900,The Binding of Isaac: Rebirth,"₩ 15,500",0
+Indie,3811390,WASD : The Adventure of Tori,"₩ 3,150",30
+Indie,1562700,SANABI,"₩ 15,500",0
+Indie,2909580,Viractal: Will You Trust Your Party?,"₩ 29,000",0
+Indie,2379780,Balatro,"₩ 13,200",20
+Indie,3314790,CloverPit,"₩ 11,000",0
+Indie,1735700,Back to the Dawn,"₩ 23,200",20
+Indie,3097560,Liar's Bar,"₩ 7,800",0
+Indie,2060160,The Farmer Was Replaced,"₩ 8,800",20
+Indie,1392860,Little Nightmares III,"₩ 34,860",30
+Indie,2190220,Touhou Danmaku Kagura Phantasia Lost,"₩ 9,600",70
+Indie,1147560,Skul: The Hero Slayer,"₩ 20,500",0
+Indie,1948280,Stacklands,"₩ 5,280",40
+Indie,1669980,Volcano Princess,"₩ 8,500",32
+Indie,1794680,Vampire Survivors,"₩ 4,000",20
+Indie,2420660,Neva,"₩ 10,750",50
+Indie,824270,KovaaK's,"₩ 8,400",20
+Indie,1372810,Teamfight Manager,"₩ 11,000",0
+Indie,2878760,KILL THE WITCH,"₩ 13,950",10
+Indie,2835570,Buckshot Roulette,"₩ 3,400",0
+Indie,1222700,A Way Out,"₩ 33,000",0
+Indie,2795540,The Midnight Walkers,"₩ 19,900",0
+Indie,2670630,Supermarket Simulator,"₩ 15,050",30
+Indie,535930,Two Point Hospital,"₩ 7,600",80
+Indie,391540,Undertale,"₩ 10,500",0
+Indie,3511030,Mini Cozy Room: Lo-Fi,"₩ 2,940",40
+Indie,3478050,Road to Empress I,"₩ 9,520",0
+Indie,1385380,Across the Obelisk,"₩ 22,000",0
+Indie,1062520,Dinkum,"₩ 24,000",0
+Indie,1206560,WorldBox - God Simulator,"₩ 21,500",0
+Indie,1591420,Hmmsim Metro,"₩ 22,000",0
+Indie,3026450,Deadly Days: Roadtrip,"₩ 10,720",35
+Indie,2062430,BALL x PIT,"₩ 16,500",0
+Indie,1139980,Travellers Rest,"₩ 19,500",0
+Indie,1290000,PowerWash Simulator,"₩ 29,800",0
+Indie,4000,Garry's Mod,"₩ 5,250",50
+Indie,613100,House Flipper,"₩ 6,750",75
+Indie,268910,Cuphead,"₩ 21,000",0
+Indie,322170,Geometry Dash,"₩ 5,600",0
+Indie,1649080,Two Point Campus,"₩ 7,600",80
+Indie,1727210,MINDHACK,"₩ 14,500",0
+Indie,2725090,HER TREES : THE PUZZLE HOUSE,"₩ 2,300",0
+Indie,2286780,Aeruta,"₩ 17,200",20
+Indie,2103140,Magicraft,"₩ 14,000",20
+Indie,2916430,Fast Food Simulator,"₩ 16,500",0
+Indie,246900,Viscera Cleanup Detail,"₩ 14,500",0
+Indie,3669570,Alchemy Factory,"₩ 17,550",10
+Indie,3419290,GOD FORSAKEN,"₩ 15,500",0
+Indie,1286580,Ship of Fools,"₩ 8,660",65
+Indie,2747330,Species: Unknown,"₩ 11,000",0
+Indie,3115220,Town to City,"₩ 27,000",0
+Indie,362890,Black Mesa,"₩ 4,300",80
+Indie,285900,Gang Beasts,"₩ 21,500",0
+Indie,262060,Darkest Dungeon®,"₩ 27,000",0
+Indie,1509960,PICO PARK,"₩ 5,500",0
+Indie,3404470,Maltese's Fluffy Onsen,"₩ 5,360",20
+Indie,1286220,Sea Power : Naval Combat in the Missile Age,"₩ 42,400",20
+Indie,3405340,Megabonk,"₩ 11,000",0
+Indie,3060170,Chained in the Backrooms,"₩ 3,400",0
+Indie,410340,Liftoff®: FPV Drone Racing,"₩ 25,000",0
+Indie,1040200,Crime Scene Cleaner,"₩ 29,000",0
+Indie,2737070,Crime Simulator,"₩ 14,980",9
+Indie,692850,Bloodstained: Ritual of the Night,"₩ 12,450",75
+Indie,1557740,ROUNDS,"₩ 6,400",0
+Indie,899770,Last Epoch,"₩ 37,500",0
+Indie,3915140,Onigiri Shop Simulator,"₩ 9,900",0
+Indie,2454960,The Great Villainess: Strategy of Lily,"₩ 25,600",20
+Indie,1296830,暖雪 Warm Snow,"₩ 12,950",30
+Indie,2820820,Jotunnslayer: Hordes of Hel,"₩ 11,550",30
+Indie,3639650,Kotama and Academy Citadel,"₩ 21,500",0
+Indie,2427700,Backpack Battles,"₩ 13,200",20
+Indie,2407270,AI LIMIT,"₩ 31,870",25
+Indie,686810,Hell Let Loose,"₩ 55,000",0
+Indie,1954200,Kena: Bridge of Spirits,"₩ 41,000",0
+Indie,1274570,DEVOUR,"₩ 11,000",0
+Indie,3311670,Bento Blocks,"₩ 15,000",0
+Indie,3417410,Storebound,"₩ 8,900",0
+Indie,531510,Just Shapes & Beats,"₩ 12,900",40
